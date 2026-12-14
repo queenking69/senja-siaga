@@ -1,0 +1,1 @@
+{"name":"senja-siaga-amplify","private":true,"type":"module","scripts":{"test":"node test/siaga.test.mjs"}}
